@@ -1,0 +1,22 @@
+{
+  "name": "home-construction-manager",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "13.4.9",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "@supabase/supabase-js": "1.36.9",
+    "xlsx": "0.19.3"
+    ,"csv-writer": "1.6.0"
+  },
+  "devDependencies": {
+    "typescript": "4.9.4"
+  }
+}
